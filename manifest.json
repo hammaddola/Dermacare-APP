@@ -1,0 +1,35 @@
+{
+    "name": "DermaCare",
+    "short_name": "DermaCare",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#071D36",
+    "theme_color": "#0B2A4A",
+    "description": "AI skin screening and licence-verified dermatologists: scan a skin concern in a minute, then book a video or in-person visit.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
